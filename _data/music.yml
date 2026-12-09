@@ -31,4 +31,10 @@ covers:
     file: past-life.m4a
     cover: past-life.jpg
 
+  - title: "Daddy Lessons"
+    subtitle: "Original by Beyoncé"
+    file: daddy-lessons.m4a
+    cover: daddy-lessons.jpg
+    fav: true
+
 originals: []
