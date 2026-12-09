@@ -10,23 +10,23 @@
 # Songs are shown in the order listed here (top = first).
 
 covers:
-  - title: "Kiss Me"
+  - title: "kiss me"
     subtitle: "Original by Ariana Grande"
     file: kiss-me.m4a
     cover: kiss-me.jpg
 
-  - title: "Stay"
+  - title: "stay"
     subtitle: "Original by Ariana Grande"
     file: stay.m4a
     cover: stay.jpg
     fav: true
 
-  - title: "Stay (A Cappella)"
+  - title: "stay (a cappella)"
     subtitle: "Original by Ariana Grande"
     file: stay-a-cappella.m4a
     cover: stay-a-cappella.jpg
 
-  - title: "Past Life"
+  - title: "past life"
     subtitle: "Original by Ariana Grande"
     file: past-life.m4a
     cover: past-life.jpg
