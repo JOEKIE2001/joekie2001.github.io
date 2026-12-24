@@ -26,6 +26,11 @@ covers:
     file: stay-a-cappella.m4a
     cover: stay-a-cappella.jpg
 
+  - title: "Dancing with a Stranger"
+    subtitle: "Original by Sam Smith"
+    file: dancing-with-a-stranger.m4a
+    cover: dancing-with-a-stranger.jpg
+
   - title: "past life"
     subtitle: "Original by Ariana Grande"
     file: past-life.m4a
